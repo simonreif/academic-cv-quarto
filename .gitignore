@@ -1,0 +1,34 @@
+# Build artifacts
+/.quarto/
+README_files/
+README.html
+CV.typ
+
+# AI Stuff
+.skills
+DEVELOPMENT.md
+AGENTS.md
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Quarto
+/.luarc.json
+
+# User-provided fonts (not distributed with template)
+*.ttf
+*.otf
+
+**/*.quarto_ipynb
+
+# Readme 
+README.html
+README_files/

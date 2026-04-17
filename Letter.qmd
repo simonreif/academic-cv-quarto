@@ -1,0 +1,84 @@
+---
+author: "Macbeth, Thane of Glamis"
+
+format:
+  academic-letter-quarto-typst:
+    papersize: a4
+    font-paths: fonts
+
+# Quarto settings
+validate-yaml: false
+
+# Colors
+colors_main: "#000000"
+colors_accent: "#8C1111"
+colors_light: "#999999"
+
+# Typography
+typography_heading_font: "Roboto"
+typography_body_font: "Source Sans 3"
+
+# Text Settings
+text_settings_body_size: 11pt
+text_settings_body_line_height: 0.7em
+text_settings_contact_size: 9pt
+
+# Margins
+margins_top: 2.5cm
+margins_bottom: 2.5cm
+margins_left: 2.5cm
+margins_right: 2.5cm
+
+# Main Info
+main_info_location: "Inverness Castle, Scotland"
+main_info_phone: "Raven's Messenger"
+main_info_email: "macbeth@shakespearesglobe.com"
+main_info_website: "https://www.shakespearesglobe.com"
+
+# Socials
+socials:
+  - url: "https://github.com/simonreif"
+    icon: "github"
+    label: "GitHub"
+  - url: "https://en.wikipedia.org/wiki/William_Shakespeare"
+    icon: "wikipedia-w"
+    label: "Wikipedia"
+  - url: "https://scholar.google.de/citations?user=L3raObsAAAAJ"
+    icon: "google-scholar"
+    label: "Google Scholar"
+
+# Letter-Specific
+letter_header_width: "70%"
+letter_date: "March 1041"
+letter_recipient: |
+  King Selection Committee \
+  **Scotland** 
+---
+
+
+```{=typst}
+#v(20pt)
+```
+
+To the Most Noble Lords and Esteemed Thanes of Scotland,
+
+I, Macbeth, Thane of Glamis and of Cawdor, humbly present myself before you as a loyal servant of this realm, to be considered for the high and solemn office of King of Scotland.
+
+From the field of battle to the halls of counsel, I have ever striven to prove my worth. Not in words alone, but in deeds that speak with the steel of my sword and the steadfastness of my allegiance. In defense of our sovereign and our land, I have faced rebellion and foreign threat alike, and by the grace of Providence and the courage of those beside me, have emerged victorious. These trials have tempered not only my arm, but my judgment.
+
+I do not lay claim to this honor out of vanity, but out of a solemn recognition of what Scotland now requires: a ruler both resolute in action and measured in thought. I would govern with justice, upholding the ancient laws and customs that bind our people, while ensuring that peace and strength endure within our borders.
+
+Should you deem me worthy of such responsibility, I pledge to rule not for personal glory, but for the prosperity and unity of Scotland. I shall listen to wise counsel, reward loyalty, and defend this kingdom against all who would see it undone.
+
+Yet if another be judged more fit, I remain, as ever, your faithful thane, ready to serve Scotland in whatever capacity honors her best.
+
+I await your judgment with humility and unwavering devotion.
+
+By my hand,
+
+```{=typst}
+#v(20pt)
+```
+
+Macbeth
+Thane of Glamis, Thane of Cawdor

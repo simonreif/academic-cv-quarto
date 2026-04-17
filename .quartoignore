@@ -1,0 +1,9 @@
+.git
+.quarto
+.gitignore
+.luarc.json
+.DS_Store
+*.typ
+*.html
+README_files/
+README.md

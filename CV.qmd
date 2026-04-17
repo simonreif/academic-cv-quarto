@@ -1,0 +1,109 @@
+---
+author: "Macbeth, Thane of Glamis" 
+
+format:
+  academic-cv-quarto-typst:
+    papersize: a4
+    font-paths: fonts
+
+# Quarto settings
+validate-yaml: false
+citeproc: false
+filters:
+  - _extensions/academic-cv-quarto/parse-bibtex.lua
+
+# Colors
+colors_main: "#000000"
+colors_accent: "#8C1111"
+colors_light: "#999999"
+
+# Typography
+typography_heading_font: "Roboto"
+typography_body_font: "Source Sans 3"
+
+# Text Settings
+text_settings_body_size: 11pt
+text_settings_body_line_height: 0.7em
+text_settings_heading_1_size: 17pt
+text_settings_heading_1_top: -14pt
+text_settings_heading_1_bottom: 0pt
+text_settings_heading_2_size: 12pt
+text_settings_contact_size: 9pt
+text_settings_footer_size: 9pt
+text_settings_section_spacing: 10pt
+text_settings_entry_spacing: 18pt
+
+# Margins
+margins_top: 2.5cm
+margins_bottom: 2.5cm
+margins_left: 2.5cm
+margins_right: 2.5cm
+
+# Main Info
+main_info_location: "Inverness Castle, Scotland"
+main_info_phone: "Raven's Messenger"
+main_info_email: "macbeth@shakespearesglobe.com"
+main_info_website: "https://www.shakespearesglobe.com"
+main_info_research_area: "Ambition Studies, Witchcraft & Prophecy, Scottish Politics"
+
+# Socials
+socials:
+  - url: "https://github.com/simonreif"
+    icon: "github"
+    label: "GitHub"
+  - url: "https://en.wikipedia.org/wiki/William_Shakespeare"
+    icon: "wikipedia-w"
+    label: "Wikipedia"
+  - url: "https://scholar.google.de/citations?user=L3raObsAAAAJ"
+    icon: "google-scholar"
+    label: "Google Scholar"
+
+# CV Metadata
+cvdate: "March 1041"
+
+
+# Bibliography mapping
+bib-files:
+  original: lit1_orig.bib
+  context: lit2_context.bib
+  adaptation: lit3_adaptation.bib
+
+---
+
+# Current Positions
+
+{{< cv-entry file="input1_current.yaml" columnWidth="80pt" >}}
+
+# Experience
+
+{{< cv-entry file="input2_experience.yaml" columnWidth="80pt" align="right, left" >}}
+
+# Research & Publications
+
+
+## Original Play
+
+::: {#refs-original}
+:::
+
+## Historical Context
+
+::: {#refs-context}
+:::
+
+## Adaptations
+
+::: {#refs-adaptation}
+:::
+
+# Professional Contributions & Achievements
+
+{{< cv-entry file="input3_achievements.yaml" columnWidth="22pt" >}}
+
+# Teaching & Leadership
+
+{{< cv-entry file="input4_teaching.yaml" columnWidth="270pt" align="left, left" >}}
+
+# Plain Text Skills
+
+Of course standard plain text can also be added here.
