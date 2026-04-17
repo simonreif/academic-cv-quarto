@@ -8,8 +8,12 @@ A modern, flexible CV template using **Quarto** and **Typst**. Features customiz
 
 ## Preview
 
-<img src="assets/screenshot_cv.png" width="45%">
-<img src="assets/screenshot_letter.png" width="45%">
+<table>
+  <tr>
+    <td><img src="assets/screenshot_cv.png" width="100%">
+    <td><img src="assets/screenshot_letter.png" width="100%">
+  </tr>
+</table>
 
 A real life example is [here](https://simonreif.github.io/assets/CV_SimonReif.pdf). 
 
