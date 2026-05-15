@@ -2,7 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Quarto](https://img.shields.io/badge/Quarto-%E2%89%A51.7.0-blue)](https://quarto.org)
-[![Version](https://img.shields.io/badge/Version-0.1.0-brightgreen)](https://github.com/simonreif/moderncv-typst/releases)
+[![Version](https://img.shields.io/badge/Version-0.1.0-brightgreen)](https://github.com/simonreif/academic-cv-quarto/releases)
 
 A modern, flexible CV template using **Quarto** and **Typst**. Features customizable colors, social media links and multiple literature lists from `.bib` files.
 
